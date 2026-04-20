@@ -1,6 +1,5 @@
 # Battery Smart Auto-QA & Coaching System
 
-![Project Banner](public/callguard.png) *<!-- Add a project banner or logo here if available -->*
 
 ## 🚀 Overview
 
